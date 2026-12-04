@@ -39,7 +39,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     company: 'Solnce Energy',
-    role: 'Software Engineering Intern',
+    role: 'SWE Intern',
     location: 'Surat, India',
     period: 'Apr 2026 to Jun 2026',
     points: [
