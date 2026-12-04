@@ -29,7 +29,7 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
-    company: 'Buyhatke Internet Private Limited',
+    company: 'Buyhatke',
     role: 'SDE Intern',
     period: 'Jan 2027 onwards',
     current: true,
